@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Miljø
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
